@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Rpcs3).
 services:
   rpcs3:
-    image: linuxserver/rpcs3:version-build-0ca5eb0efe50ec4e8aa07892ab86d57842246eb4
+    image: linuxserver/rpcs3:version-build-6ecaa5607ad51159291a82ba78d54fae2fcb8f35
     environment:
       PUID: '1000'
       PGID: '1000'
