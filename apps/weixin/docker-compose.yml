@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Weixin).
 services:
   weixin:
-    image: linuxserver/weixin:version-5e9d1777
+    image: linuxserver/weixin:version-f87dcb7d
     environment:
       PUID: '1000'
       PGID: '1000'

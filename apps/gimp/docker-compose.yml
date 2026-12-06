@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Gimp).
 services:
   gimp:
-    image: linuxserver/gimp:version-b9079448
+    image: linuxserver/gimp:version-289bd56c
     environment:
       PUID: '1000'
       PGID: '1000'
