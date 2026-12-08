@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Dogwalk).
 services:
   dogwalk:
-    image: linuxserver/dogwalk:version-5053a4e9
+    image: linuxserver/dogwalk:version-9b321104
     environment:
       PUID: '1000'
       PGID: '1000'

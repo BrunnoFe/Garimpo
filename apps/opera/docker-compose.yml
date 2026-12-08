@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Opera).
 services:
   opera:
-    image: linuxserver/opera:141.0.6089
+    image: linuxserver/opera:142.0.6098
     environment:
       PUID: '1000'
       PGID: '1000'

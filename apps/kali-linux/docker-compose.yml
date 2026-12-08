@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Kali-linux).
 services:
   kali-linux:
-    image: linuxserver/kali-linux:version-04f2f4f6
+    image: linuxserver/kali-linux:version-1e5d76a9
     environment:
       PUID: '1000'
       PGID: '1000'

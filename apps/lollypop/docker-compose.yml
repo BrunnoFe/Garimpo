@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Lollypop).
 services:
   lollypop:
-    image: linuxserver/lollypop:1.4.45
+    image: linuxserver/lollypop:1.4.49
     environment:
       PUID: '1000'
       PGID: '1000'
