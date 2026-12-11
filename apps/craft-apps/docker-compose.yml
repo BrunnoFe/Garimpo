@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Craft-apps).
 services:
   craft-apps:
-    image: linuxserver/craft-apps:0.24.4
+    image: linuxserver/craft-apps:0.24.6
     environment:
       PUID: '1000'
       PGID: '1000'

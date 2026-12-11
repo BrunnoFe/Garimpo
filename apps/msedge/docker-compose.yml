@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Msedge).
 services:
   msedge:
-    image: linuxserver/msedge:158.0.4370
+    image: linuxserver/msedge:159.0.4402
     environment:
       PUID: '1000'
       PGID: '1000'
