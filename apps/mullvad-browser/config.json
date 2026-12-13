@@ -6,7 +6,7 @@
   "port": 3095,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 3,
+  "tipi_version": 4,
   "version": "16.0.4",
   "categories": [
     "utilities"
@@ -17,9 +17,10 @@
   "source": "https://github.com/WisdomSky/LinuxServer-AppStore",
   "form_fields": [],
   "supported_architectures": [
-    "amd64"
+    "amd64",
+    "arm64"
   ],
   "min_tipi_version": "4.7.0",
   "created_at": 1794954319126,
-  "updated_at": 1796849689259
+  "updated_at": 1797197486050
 }
