@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Freecad).
 services:
   freecad:
-    image: linuxserver/freecad:26.3.20261213
+    image: linuxserver/freecad:26.3.20261219
     environment:
       PUID: '1000'
       PGID: '1000'

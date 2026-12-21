@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Modmanager).
 services:
   modmanager:
-    image: linuxserver/modmanager:version-7709da07
+    image: linuxserver/modmanager:version-5650090e
     environment:
       PUID: '1000'
       PGID: '1000'
