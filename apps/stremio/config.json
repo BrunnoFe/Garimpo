@@ -6,8 +6,8 @@
   "port": 8100,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v1.3.4",
+  "tipi_version": 2,
+  "version": "v1.3.19",
   "categories": [
     "media"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://www.stremio.com",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798120192980
 }

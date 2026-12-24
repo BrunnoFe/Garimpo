@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/PsiTransfer).
 services:
   psitransfer:
-    image: psitrax/psitransfer:v2.4.1
+    image: psitrax/psitransfer:v2.4.8
     environment:
       PSITRANSFER_ADMIN_PASS: ${PSITRANSFER_ADMIN_PASS}
     volumes:

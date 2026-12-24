@@ -10,7 +10,7 @@ services:
     - AUTO_SERVER_URL=1
     devices:
     - /dev/dri:/dev/dri
-    image: tsaridas/stremio-docker:v1.3.4
+    image: tsaridas/stremio-docker:v1.3.19
     volumes:
     - ${APP_DATA_DIR}/data/config:/root/.stremio-server
     ports:

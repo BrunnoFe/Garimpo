@@ -6,8 +6,8 @@
   "port": 1111,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "1.8.7",
+  "tipi_version": 2,
+  "version": "1.8.9",
   "categories": [
     "utilities"
   ],
@@ -36,5 +36,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://blinko.space/",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798120192980
 }

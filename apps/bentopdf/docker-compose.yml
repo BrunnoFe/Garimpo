@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/BentoPDF).
 services:
   bentopdf:
-    image: ghcr.io/alam00000/bentopdf-simple:2.8.8
+    image: ghcr.io/alam00000/bentopdf-simple:2.8.12
     deploy:
       resources:
         reservations:

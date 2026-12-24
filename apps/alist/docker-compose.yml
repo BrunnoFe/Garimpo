@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Alist).
 services:
   alist:
-    image: xhofe/alist:v3.40.0
+    image: xhofe/alist:v3.70.0
     deploy:
       resources:
         reservations:

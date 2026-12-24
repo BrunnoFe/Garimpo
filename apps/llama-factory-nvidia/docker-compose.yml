@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/LLaMA-Factory_Nvidia).
 services:
   llama-factory-nvidia:
-    image: hiyouga/llamafactory:0.9.4
+    image: hiyouga/llamafactory:0.9.5
     tty: true
     stdin_open: true
     command:

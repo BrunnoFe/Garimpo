@@ -6,8 +6,8 @@
   "port": 5801,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v26.03.3",
+  "tipi_version": 2,
+  "version": "v26.12.3",
   "categories": [
     "media"
   ],
@@ -22,5 +22,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://handbrake.fr",
   "created_at": 1794954339507,
-  "updated_at": 1794954339507
+  "updated_at": 1798120192980
 }

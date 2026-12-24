@@ -9,7 +9,7 @@ services:
       WORK_DIR: /data/albyhub
       LOG_EVENTS: true
     command: []
-    image: ghcr.io/getalby/hub:v1.22.2
+    image: ghcr.io/getalby/hub:v1.24.11
     deploy:
       resources:
         reservations:
