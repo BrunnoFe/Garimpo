@@ -12,7 +12,7 @@ services:
       resources:
         reservations:
           memory: 64M
-    image: rogerfar/rdtclient:2.0.147
+    image: rogerfar/rdtclient:2.0.149
     volumes:
     - ${ROOT_FOLDER_HOST}/media/downloads:/data/downloads
     - ${APP_DATA_DIR}/data/db:/data/db

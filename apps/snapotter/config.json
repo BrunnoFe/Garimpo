@@ -6,8 +6,8 @@
   "port": 1349,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 2,
-  "version": "2.2.0",
+  "tipi_version": 3,
+  "version": "2.4.0",
   "categories": [
     "utilities"
   ],
@@ -38,5 +38,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://snapotter.com",
   "created_at": 1794934190919,
-  "updated_at": 1794954339507
+  "updated_at": 1798206202587
 }

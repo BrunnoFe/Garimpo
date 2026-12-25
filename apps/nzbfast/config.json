@@ -6,8 +6,8 @@
   "port": 6790,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "1.3.1",
+  "tipi_version": 2,
+  "version": "1.11.0",
   "categories": [
     "media"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://nzbfast.github.io/nzbfast/",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798206202587
 }

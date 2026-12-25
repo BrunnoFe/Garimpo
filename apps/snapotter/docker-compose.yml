@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/SnapOtter).
 services:
   snapotter:
-    image: snapotter/snapotter:2.2.0
+    image: snapotter/snapotter:2.4.0
     deploy:
       resources:
         reservations:

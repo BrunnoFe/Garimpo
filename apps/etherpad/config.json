@@ -6,8 +6,8 @@
   "port": 9001,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 2,
-  "version": "3.1.0",
+  "tipi_version": 3,
+  "version": "3.3.31",
   "categories": [
     "utilities"
   ],
@@ -31,5 +31,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://etherpad.org/",
   "created_at": 1794934190919,
-  "updated_at": 1794954339507
+  "updated_at": 1798206202587
 }

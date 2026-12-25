@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/ConvertX).
 services:
   convertx:
-    image: c4illin/convertx:v0.17.0
+    image: c4illin/convertx:v0.20.0
     deploy:
       resources:
         reservations:

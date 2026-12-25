@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/ProjectNOMAD).
 services:
   admin:
-    image: ghcr.io/crosstalk-solutions/project-nomad:1.35.1
+    image: ghcr.io/crosstalk-solutions/project-nomad:1.35.3
     extra_hosts:
     - host.docker.internal:host-gateway
     environment:

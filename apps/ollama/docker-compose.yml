@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Ollama).
 services:
   ollama:
-    image: ollama/ollama:0.24.0
+    image: ollama/ollama:0.40.26
     deploy:
       resources:
         limits:

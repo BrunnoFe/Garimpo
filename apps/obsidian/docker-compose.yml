@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Obsidian).
 services:
   obsidian:
-    image: lscr.io/linuxserver/obsidian:1.12.7
+    image: lscr.io/linuxserver/obsidian:1.15.1
     deploy:
       resources:
         reservations:

@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Adminer).
 services:
   adminer:
-    image: adminer:5.4.2
+    image: adminer:6.3.2
     deploy:
       resources:
         reservations:

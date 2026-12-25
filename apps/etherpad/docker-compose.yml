@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Etherpad).
 services:
   etherpad:
-    image: etherpad/etherpad:3.1.0
+    image: etherpad/etherpad:3.3.31
     deploy:
       resources:
         reservations:

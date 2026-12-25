@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Nametag).
 services:
   nametag:
-    image: ghcr.io/mattogodoy/nametag:0.64.0
+    image: ghcr.io/mattogodoy/nametag:0.70.0
     deploy:
       resources:
         reservations:

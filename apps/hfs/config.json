@@ -6,8 +6,8 @@
   "port": 8082,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 2,
-  "version": "v3.3.4",
+  "tipi_version": 3,
+  "version": "v3.4.3",
   "categories": [
     "utilities"
   ],
@@ -32,5 +32,5 @@
   "website": "https://rejetto.com/hfs/",
   "url_suffix": "/~/admin/",
   "created_at": 1794934190919,
-  "updated_at": 1794954339507
+  "updated_at": 1798206202587
 }

@@ -6,8 +6,8 @@
   "port": 3325,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v0.10.10",
+  "tipi_version": 2,
+  "version": "v0.10.15",
   "categories": [
     "utilities"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://logseq.com/",
   "created_at": 1794954339507,
-  "updated_at": 1794954339507
+  "updated_at": 1798206202587
 }

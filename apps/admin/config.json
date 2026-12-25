@@ -6,8 +6,8 @@
   "port": 8088,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "1.35.1",
+  "tipi_version": 2,
+  "version": "1.35.3",
   "categories": [
     "utilities"
   ],
@@ -41,5 +41,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://www.projectnomad.us",
   "created_at": 1794954339507,
-  "updated_at": 1794954339507
+  "updated_at": 1798206202587
 }

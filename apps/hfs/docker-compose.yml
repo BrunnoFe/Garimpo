@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/HFS).
 services:
   hfs:
-    image: rejetto/hfs:v3.3.4
+    image: rejetto/hfs:v3.4.3
     environment:
       HFS_PORT: '80'
       HFS_INITIAL_ADMIN_PASSWORD: ${HFS_INITIAL_ADMIN_PASSWORD}
