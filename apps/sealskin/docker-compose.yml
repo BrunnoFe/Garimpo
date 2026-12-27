@@ -6,6 +6,7 @@ services:
       PUID: '1000'
       PGID: '1000'
       TZ: ${TZ}
+      SEALSKIN_SESSION_ISOLATION: ''
       HOST_URL: ''
     ports:
     - target: 8443

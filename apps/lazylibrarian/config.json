@@ -6,8 +6,8 @@
   "port": 5299,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 21,
-  "version": "version-155784b1",
+  "tipi_version": 22,
+  "version": "version-121721ba",
   "categories": [
     "media"
   ],
@@ -22,5 +22,5 @@
   ],
   "min_tipi_version": "4.7.0",
   "created_at": 1794933869158,
-  "updated_at": 1797866048886
+  "updated_at": 1798377176857
 }

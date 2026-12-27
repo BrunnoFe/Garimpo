@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Shadps4).
 services:
   shadps4:
-    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-12-588d2e34faa7f33b72233a16ab94fb0ee8dae40c
+    image: linuxserver/shadps4:version-shadPS4QtLauncher-2026-12-26-3bf20a1c80e8d8aa582479c2c0318ffc4abe5c91
     environment:
       PUID: '1000'
       PGID: '1000'
