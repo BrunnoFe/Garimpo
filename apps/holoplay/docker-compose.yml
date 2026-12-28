@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/HoloPlay).
 services:
   holoplay:
-    image: spout8301/holoplay:1.12.3
+    image: spout8301/holoplay:1.13.6
     privileged: true
     x-runtipi:
       is_main: true

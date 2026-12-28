@@ -6,8 +6,8 @@
   "port": 5245,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 2,
-  "version": "v4.2.2",
+  "tipi_version": 3,
+  "version": "v4.2.10",
   "categories": [
     "utilities"
   ],
@@ -31,5 +31,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://oplist.org/",
   "created_at": 1794934190919,
-  "updated_at": 1794954339507
+  "updated_at": 1798475727786
 }

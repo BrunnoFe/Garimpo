@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Qui).
 services:
   qui:
-    image: ghcr.io/autobrr/qui:v1.28.0
+    image: ghcr.io/autobrr/qui:v1.40.0
     depends_on:
       postgres:
         condition: service_healthy

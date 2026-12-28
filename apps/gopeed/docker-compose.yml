@@ -7,7 +7,7 @@ services:
           memory: 256M
         reservations:
           memory: 256M
-    image: liwei2633/gopeed:v1.9.3
+    image: liwei2633/gopeed:v2.0.0
     volumes:
     - ${APP_DATA_DIR}/data/data:/app/storage
     - ${ROOT_FOLDER_HOST}/media/downloads:/app/Downloads

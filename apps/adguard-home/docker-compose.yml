@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/AdGuardHome).
 services:
   adguard-home:
-    image: adguard/adguardhome:v0.107.79
+    image: adguard/adguardhome:v1.0.3
     deploy:
       resources:
         reservations:

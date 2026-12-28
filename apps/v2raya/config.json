@@ -6,8 +6,8 @@
   "port": 2017,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v2.2.7.5",
+  "tipi_version": 2,
+  "version": "v2.5.18",
   "categories": [
     "network"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://v2raya.org/",
   "created_at": 1794954339507,
-  "updated_at": 1794954339507
+  "updated_at": 1798475727786
 }

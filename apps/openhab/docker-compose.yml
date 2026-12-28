@@ -5,7 +5,7 @@ services:
       CRYPTO_POLICY: unlimited
       PGID: '1000'
       PUID: '1000'
-    image: openhab/openhab:5.1.4
+    image: openhab/openhab:5.3.0
     deploy:
       resources:
         reservations:

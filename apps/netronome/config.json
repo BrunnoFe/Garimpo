@@ -6,8 +6,8 @@
   "port": 7575,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v0.13.0",
+  "tipi_version": 2,
+  "version": "v0.17.0",
   "categories": [
     "network"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://netrono.me",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

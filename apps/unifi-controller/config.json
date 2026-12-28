@@ -6,8 +6,8 @@
   "port": 8383,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "8.0.7",
+  "tipi_version": 2,
+  "version": "8.0.24-ls221",
   "categories": [
     "network"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://ui.com",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

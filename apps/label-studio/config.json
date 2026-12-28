@@ -6,8 +6,8 @@
   "port": 3082,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "1.23.0",
+  "tipi_version": 2,
+  "version": "1.23.2",
   "categories": [
     "ai"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://labelstud.io/",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

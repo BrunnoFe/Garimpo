@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/OpenList).
 services:
   openlist:
-    image: openlistteam/openlist:v4.2.2
+    image: openlistteam/openlist:v4.2.10
     deploy:
       resources:
         reservations:

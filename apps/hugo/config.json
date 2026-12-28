@@ -6,8 +6,8 @@
   "port": 1313,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v0.161.1",
+  "tipi_version": 2,
+  "version": "v0.173.1",
   "categories": [
     "development"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://gohugo.io/",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

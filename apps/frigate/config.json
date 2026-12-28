@@ -6,8 +6,8 @@
   "port": 8971,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "0.17.2",
+  "tipi_version": 2,
+  "version": "0.18.4",
   "categories": [
     "automation"
   ],
@@ -24,5 +24,5 @@
   "website": "https://frigate.video/",
   "https": true,
   "created_at": 1794954339507,
-  "updated_at": 1794954339507
+  "updated_at": 1798475727786
 }

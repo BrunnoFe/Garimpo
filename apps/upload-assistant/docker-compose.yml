@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/UploadAssistant).
 services:
   upload-assistant:
-    image: ghcr.io/wastaken7/upload-assistant:v4.9
+    image: ghcr.io/wastaken7/upload-assistant:v5.4
     command:
     - --webui
     - 0.0.0.0:5000

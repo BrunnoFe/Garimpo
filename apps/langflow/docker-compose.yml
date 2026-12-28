@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/LangFlow).
 services:
   langflow:
-    image: langflowai/langflow:1.9.3
+    image: langflowai/langflow:1.14.1
     user: 0:0
     depends_on:
     - langflow-postgres

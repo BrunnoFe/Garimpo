@@ -6,8 +6,8 @@
   "port": 3001,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v0.107.79",
+  "tipi_version": 2,
+  "version": "v1.0.3",
   "categories": [
     "network"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://adguard.com/en/adguard-home/overview.html",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

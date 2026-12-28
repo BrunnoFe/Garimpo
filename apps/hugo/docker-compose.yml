@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Hugo).
 services:
   hugo:
-    image: ghcr.io/gohugoio/hugo:v0.161.1
+    image: ghcr.io/gohugoio/hugo:v0.173.1
     deploy:
       resources:
         reservations:

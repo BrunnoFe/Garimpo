@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/Netronome).
 services:
   netronome:
-    image: ghcr.io/autobrr/netronome:v0.13.0
+    image: ghcr.io/autobrr/netronome:v0.17.0
     entrypoint:
     - /sbin/tini
     - --

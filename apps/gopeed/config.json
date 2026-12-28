@@ -6,8 +6,8 @@
   "port": 9999,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "v1.9.3",
+  "tipi_version": 2,
+  "version": "v2.0.0",
   "categories": [
     "media"
   ],
@@ -23,5 +23,5 @@
   "min_tipi_version": "4.7.0",
   "website": "https://gopeed.com",
   "created_at": 1794934190919,
-  "updated_at": 1794934190919
+  "updated_at": 1798475727786
 }

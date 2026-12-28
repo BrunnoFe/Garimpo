@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/IceWhaleTech/CasaOS-AppStore (Apps/V2rayA).
 services:
   v2raya:
-    image: mzz2017/v2raya:v2.2.7.5
+    image: mzz2017/v2raya:v2.5.18
     deploy:
       resources:
         reservations:
