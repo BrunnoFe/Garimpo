@@ -6,8 +6,8 @@
   "port": 3085,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 7,
-  "version": "version-07fe2b5b",
+  "tipi_version": 8,
+  "version": "0.18.0-romm",
   "categories": [
     "utilities"
   ],
@@ -21,5 +21,5 @@
   ],
   "min_tipi_version": "4.7.0",
   "created_at": 1794933869158,
-  "updated_at": 1797298624911
+  "updated_at": 1798475704457
 }
