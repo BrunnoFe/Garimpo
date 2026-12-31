@@ -1,13 +1,21 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Sealskin).
 services:
   sealskin:
-    image: linuxserver/sealskin:0.5.3
+    image: linuxserver/sealskin:0.6.1
     environment:
       PUID: '1000'
       PGID: '1000'
       TZ: ${TZ}
-      SEALSKIN_SESSION_ISOLATION: ''
       HOST_URL: ''
+      CLOUDFLARED_TOKEN: ''
+      CLOUDFLARED_QUICK_TUNNEL: ''
+      CLOUDFLARED_EXTRA_ARGS: ''
+      TAILSCALE_AUTHKEY: ''
+      TAILSCALE_HOSTNAME: ''
+      TAILSCALE_FUNNEL: ''
+      TAILSCALE_ENABLED: ''
+      TAILSCALE_USERSPACE: ''
+      TAILSCALE_EXTRA_ARGS: ''
     ports:
     - target: 8443
       published: 8443
