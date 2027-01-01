@@ -6,8 +6,8 @@
   "port": 3075,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 8,
-  "version": "version-03b0ec81",
+  "tipi_version": 9,
+  "version": "version-d7f73f6e",
   "categories": [
     "utilities"
   ],
@@ -21,5 +21,5 @@
   ],
   "min_tipi_version": "4.7.0",
   "created_at": 1794933869158,
-  "updated_at": 1798377176857
+  "updated_at": 1798815338082
 }

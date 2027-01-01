@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Chromium).
 services:
   chromium:
-    image: linuxserver/chromium:version-3444baf2
+    image: linuxserver/chromium:version-fc9708db
     environment:
       PUID: '1000'
       PGID: '1000'

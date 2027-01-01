@@ -1,7 +1,7 @@
 # Convertido pelo Garimpo do BrunOS a partir de https://github.com/WisdomSky/LinuxServer-AppStore (Apps/Steam).
 services:
   steam:
-    image: linuxserver/steam:version-03b0ec81
+    image: linuxserver/steam:version-d7f73f6e
     environment:
       PUID: '1000'
       PGID: '1000'
