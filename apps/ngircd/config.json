@@ -6,8 +6,8 @@
   "port": 6667,
   "exposable": true,
   "dynamic_config": true,
-  "tipi_version": 1,
-  "version": "version-27-r1",
+  "tipi_version": 2,
+  "version": "version-28-r0",
   "categories": [
     "social"
   ],
@@ -22,5 +22,5 @@
   ],
   "min_tipi_version": "4.7.0",
   "created_at": 1794933869158,
-  "updated_at": 1794933869158
+  "updated_at": 1798897198959
 }
